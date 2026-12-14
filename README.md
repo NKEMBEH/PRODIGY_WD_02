@@ -32,8 +32,12 @@ Note: K-Means starts from random points, so the group numbers can change each ti
 ## How to run
 
 ```bash
-pip install pandas scikit-learn matplotlib seaborn notebook
+pip install -r requirements.txt
 jupyter notebook PRODIGY_WD_02.ipynb
 ```
 
 Run the notebook from this folder so it can find `Mall_Customers.csv`.
+
+## License
+
+[MIT](LICENSE)
